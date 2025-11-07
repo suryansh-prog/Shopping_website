@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  width: 25vw;               /* keep your preferred width */
+  height: 40vh;              /* keep your preferred height */
+  /* background: linear-gradient(135deg, #0066ff 0%, #0052cc 100%); */
+  border-radius: 15px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;    /* arrange title + details vertically */
+  justify-content: space-between;
+  color: white;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  margin: 20px;              /* add space around each box */
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Product title */
+.container h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10px;
+}
+
+/* Details section */
+.dets {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 15px;
+}
+
+/* Price text */
+.dets p {
+  font-size: 20px;
+  color: white;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Add to cart button */
+.dets button {
+  padding: 15px 30px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #222;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.dets button:hover {
+  background-color: #000;
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.dets button:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: Arial, sans-serif;
+}
+
+.main-cart {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+}
+
+/* 🛒 Left Cart Section */
+.cart-sec {
+  height: 100vh;
+  width: 25vw;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  overflow-y: auto;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+/* 🛍️ Right Product Section */
+.cart-details {
+  height: 100vh;
+  width: 75vw;
+  background-color: gray;
+
+  /* make blue boxes row-wise */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  overflow-y: auto;
+}
